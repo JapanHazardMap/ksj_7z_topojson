@@ -2,28 +2,12 @@
   "config": {
     "excludeMergePMTiles": false,
     "excludePublicRepo": false,
-    "excludeGitHubReleases": true,
+    "excludeGitHubReleases": false,
     "excludeCatalogJson": true,
     "excludeViewerData": true,
     "excludeGitManagement": false
   },
   "history": [
-    {
-      "timestamp": "2026-12-10T08:55:55.710+09:00",
-      "bytes": 145046049
-    },
-    {
-      "timestamp": "2026-12-11T06:19:34.300+09:00",
-      "bytes": 145046049
-    },
-    {
-      "timestamp": "2026-12-11T06:35:25.530+09:00",
-      "bytes": 145046049
-    },
-    {
-      "timestamp": "2026-12-11T06:46:01.573+09:00",
-      "bytes": 145046049
-    },
     {
       "timestamp": "2026-12-11T07:15:11.051+09:00",
       "bytes": 145046049
@@ -47,6 +31,22 @@
     {
       "timestamp": "2026-12-14T04:37:35.091+09:00",
       "bytes": 649044044
+    },
+    {
+      "timestamp": "2026-12-23T23:02:06.083+09:00",
+      "bytes": 649044044
+    },
+    {
+      "timestamp": "2026-12-23T23:18:02.569+09:00",
+      "bytes": 649044044
+    },
+    {
+      "timestamp": "2026-12-23T23:42:52.980+09:00",
+      "bytes": 649044044
+    },
+    {
+      "timestamp": "2026-12-24T00:02:43.235+09:00",
+      "bytes": 649044044
     }
   ],
   "history_limit": 10,
@@ -58,5 +58,7 @@
     "fileName": "paths.config.json",
     "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_7z_topojson\\paths.config.json"
   },
-  "pagedDatasets": {}
+  "pagedDatasets": {
+    "A31a": "ksj_7z_topojson_p1"
+  }
 }
